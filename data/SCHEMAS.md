@@ -1,6 +1,8 @@
 # Data schemas
 
-## Conventions (all files)
+See [N5.md](N5.md) for the five-input archive and its gate ordering.
+
+## Four-input conventions
 
 **Truth table**: a 4-input Boolean function is a 16-bit integer `T`; bit `m`
 of `T` is `f(x)` for the assignment with `x_j = (m >> j) & 1`, `j = 0..3`.

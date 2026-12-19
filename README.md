@@ -1,4 +1,4 @@
-# Atlas — exact minimal threshold circuits for all 4-input Boolean functions
+# Atlas — minimum-cost threshold circuits
 
 [![verify](https://github.com/zane31415/Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/zane31415/Atlas/actions/workflows/verify.yml)
 
@@ -12,7 +12,19 @@ The cost model is **evaluation cost**: `cost = wires + gates`, where wires
 = nonzero weights (the interconnect currency of Kane–Williams, STOC 2016)
 and gates = threshold nodes.
 
-## Two circuit models, both tabulated
+## Five inputs · 572,389 classes
+
+The [five-input archive](data/n5.jsonl.gz) covers the NPN classes in our
+three-gate cohort under the full-DAG model. **373 classes cost less with
+four gates** because the extra gate saves at least two wires. Each of
+those rows includes both circuits. Try `python tools/verify_n5.py --canon 1785048`.
+
+This is a partial five-input table. The [schema and search notes](data/N5.md)
+distinguish directly checkable circuits from solver-reported minimality.
+For this addition cite the repository commit. The v1.1.0 citation and
+the rest of this guide cover four inputs.
+
+## Four inputs · two circuit models, both tabulated
 
 Whether a gate may read the **raw inputs** as well as the layer below it
 turns out to change every number in this atlas, so both models are stored
@@ -307,7 +319,7 @@ repository is a reference *table with certificates* for the complete
 ## License
 
 Code (tools, solver library): **MIT** — see [LICENSE](LICENSE).
-Data (`data/*.jsonl`, `n4_summary.csv`): **CC0 1.0** (public domain
+Data (including `data/n5.jsonl.gz` and `n4_summary.csv`): **CC0 1.0** (public domain
 dedication) — see [data/LICENSE](data/LICENSE).
 
 ## Citing

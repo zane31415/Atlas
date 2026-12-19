@@ -2,6 +2,12 @@
 
 Dates are the dates of the work, not of any release.
 
+## Unreleased
+
+Added the five-input full-DAG three-gate cohort, paired witnesses for
+373 strict savings, and a standard-library verifier. Four-input tables
+are unchanged. See [N5](data/N5.md) for coverage and proof scope.
+
 ## v1.1.0 — 2026-08-06
 
 Two changes to `data/`, one a **correction** and one an **improvement**.

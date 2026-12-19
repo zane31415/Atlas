@@ -10,6 +10,7 @@ jobs:
           python-version: "3.x"
       # full re-verification of every stored circuit (stdlib only)
       - run: python tools/verify_atlas.py
+      - run: python tools/verify_n5.py --floors
       # lookup smoke: canonical class, a transformed table, capped regime,
       # constructive form — each re-verifies its output before printing.
       # Both circuit models are exercised; --regime and --constructive are
